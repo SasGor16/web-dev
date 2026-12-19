@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Орбита · Вход</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header><strong>◒ Орбита</strong><span>Учебный проект</span></header>
+    <main>
+      <aside aria-hidden="true">
+        <div class="planet"></div>
+        <small>01 / 08　 •　 САТУРН</small>
+      </aside>
+      <section id="app" aria-label="Авторизация">
+        <form novalidate>
+          <h1>С возвращением</h1>
+          <p>Войдите в личный кабинет</p>
+          <div class="social">
+            <button type="button">GitHub</button
+            ><button type="button">ВКонтакте</button>
+          </div>
+          <div class="divider">или по почте</div>
+          <label for="email">Электронная почта</label>
+          <input
+            id="email"
+            type="email"
+            autocomplete="username"
+            required
+            aria-describedby="emailError"
+            placeholder="name@example.com"
+          />
+          <div role="alert" id="emailError"></div>
+          <label for="password">Пароль</label>
+          <div class="wrap">
+            <input
+              id="password"
+              type="password"
+              autocomplete="current-password"
+              required
+              aria-describedby="passwordError"
+              placeholder="От 8 символов и цифра"
+            /><button type="button" id="toggle">Показать</button>
+          </div>
+          <div role="alert" id="passwordError"></div>
+          <label class="check"
+            ><input type="checkbox" id="remember" />Сохранять сессию</label
+          >
+          <div role="alert" id="error"></div>
+          <button class="primary">Войти</button>
+          <button type="button" id="fill">Заполнить демоданные</button>
+        </form>
+        <div id="profile" hidden>
+          <h1 tabindex="-1">Вы вошли!</h1>
+          <p id="user"></p>
+          <button class="primary">Выйти</button>
+        </div>
+      </section>
+    </main>
+    <footer>© Орбита 2026 <span>Демо · Соцсети имитируются</span></footer>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
